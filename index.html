@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>wind · GDAS 10 m wind globe</title>
+    <link rel="canonical" href="https://projects.thephilomath.xyz/wind-globe/" />
     <style>
       html,
       body {
@@ -415,7 +416,8 @@
       }
       async function loadWind(date) {
         const stride = parseInt(document.getElementById("stride").value, 10);
-        const base = date ? `/weather/${date}` : "/weather/current";
+        // relative, so the page also works under projects.thephilomath.xyz/wind-globe/
+        const base = date ? `weather/${date}` : "weather/current";
         const url = stride > 1 ? `${base}?stride=${stride}` : base;
         hud.innerHTML = `<b>wind</b> — fetching GDAS ${date || "latest"} from NOMADS, extracting 10 m U/V${stride > 1 ? ` (stride ${stride})` : ""}…`;
         try {

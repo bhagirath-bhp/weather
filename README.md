@@ -1,7 +1,7 @@
 # wind
 
 Live 10 m wind over a draggable globe, from NOAA GDAS 0.25° analyses.
-**Demo:** https://weather-ruddy-three.vercel.app/
+**Demo:** https://projects.thephilomath.xyz/wind-globe/
 
 A small Go service on Vercel fetches the latest GDAS cycle from NOMADS,
 pulls out the 10 m U/V components, and ships the full 1440×721 grid to a
